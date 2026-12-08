@@ -1,6 +1,6 @@
 # TEMPLATE for the rolling nightly cask. The nightly workflow (release-nightly.yml)
-# renders 1.0.0-nightly.995 (full pre-release semver, so `brew upgrade` sees each new build),
-# a4309a8c71ec96638e6da60a1b64e113d8271c969237db1eeca4c5de4670c2f9 (the published DMG's checksum) and klardrop-1.0.0.dmg (the version-stamped DMG filename),
+# renders 1.0.0-nightly.1007 (full pre-release semver, so `brew upgrade` sees each new build),
+# dfcc16b0f16d7bc43c06689a9c99eab1647b80c4765135f61382914a948a83f5 (the published DMG's checksum) and klardrop-1.0.0.dmg (the version-stamped DMG filename),
 # then pushes the result to the tap as Casks/klardrop-nightly.rb.
 #
 # Install:  brew install --cask carlonzo/klardrop/klardrop-nightly
@@ -10,8 +10,8 @@
 # secrets present) — an unsigned nightly installs but Gatekeeper blocks first launch.
 
 cask "klardrop-nightly" do
-  version "1.0.0-nightly.995"
-  sha256 "a4309a8c71ec96638e6da60a1b64e113d8271c969237db1eeca4c5de4670c2f9"
+  version "1.0.0-nightly.1007"
+  sha256 "dfcc16b0f16d7bc43c06689a9c99eab1647b80c4765135f61382914a948a83f5"
 
   url "https://github.com/carlonzo/klardrop/releases/download/nightly/klardrop-1.0.0.dmg"
   name "Klardrop (nightly)"
